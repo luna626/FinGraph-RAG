@@ -1,0 +1,13 @@
+{
+  "total_queries": 100,
+  "top_k": 5,
+  "retrieval_recall_at_1": 0.67,
+  "retrieval_recall_at_k": 0.82,
+  "retrieval_mrr_at_k": 0.73,
+  "entity_recall_avg": 0.8356150793650794,
+  "relationship_type_recall_avg": 0.4166666666666667,
+  "relationship_edge_recall_avg": 0.04,
+  "entity_recall_coverage": 100,
+  "relationship_type_recall_coverage": 100,
+  "relationship_edge_recall_coverage": 100
+}

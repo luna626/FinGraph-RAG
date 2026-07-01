@@ -1,0 +1,101 @@
+query_id,query_text,ground_truth_article_id,retrieval_found_rank,hit_at_1,hit_at_k,reciprocal_rank,expected_entity_count,returned_entity_count,entity_recall,expected_relation_type_count,returned_relation_type_count,relationship_type_recall,expected_relation_edge_count,returned_relation_edge_count,relationship_edge_recall
+q_0000,Which company was involved in the acquisition of retail stores?,413,2,0,1,0.5,7,52,1.0,4,5,0.0,6,20,0.0
+q_0001,Tell me about Ronnie Screwvala's professional background,159,1,1,1,1.0,7,52,1.0,6,3,0.3333333333333333,6,18,0.0
+q_0002,What products or services does Log9 offer?,36,,0,0,0.0,8,60,0.0,3,5,0.0,4,20,0.0
+q_0003,Which company makes electric cars?,38,,0,0,0.0,8,48,0.5,1,12,1.0,2,30,1.0
+q_0004,Which company was involved in the acquisition of Plaid?,215,1,1,1,1.0,5,40,1.0,5,5,0.6,5,20,0.0
+q_0005,"Which company was involved in the acquisition of United Capital Financial Advisers , LLC?",225,1,1,1,1.0,5,44,1.0,5,5,0.6,5,20,0.0
+q_0006,What products or services does Waters ( WAT ) offer?,89,1,1,1,1.0,2,25,1.0,1,1,1.0,1,5,0.0
+q_0007,Where does Randall J. Lewis work?,192,1,1,1,1.0,4,46,1.0,2,2,1.0,3,27,0.0
+q_0008,What products or services does Oil States International ( OIS ) offer?,103,1,1,1,1.0,2,45,1.0,1,6,0.0,1,25,0.0
+q_0009,Which company makes interactive display systems and solutions?,78,,0,0,0.0,9,45,0.0,4,6,0.5,5,20,0.0
+q_0010,What products or services does Aether Industries offer?,55,4,0,1,0.25,6,61,1.0,4,5,0.25,5,20,0.0
+q_0011,What company does Tony Xu work for?,157,1,1,1,1.0,6,40,1.0,3,2,0.6666666666666666,5,24,0.0
+q_0012,What products or services does Novel Laboratories Inc offer?,61,,0,0,0.0,5,37,0.0,3,5,0.0,3,20,0.0
+q_0013,What products or services does BYD offer?,38,4,0,1,0.25,8,48,1.0,1,9,0.0,2,19,0.0
+q_0014,What company does Sanford Alexander Moss work for?,185,1,1,1,1.0,3,43,1.0,2,2,0.5,2,24,0.0
+q_0015,What products or services does Avient Corporation ( NYSE: AVNT ) offer?,92,1,1,1,1.0,3,51,1.0,1,5,0.0,1,20,0.0
+q_0016,Which company makes CRB-701 Nectin-4 anti-drug-conjugate ( ADC )?,79,1,1,1,1.0,8,43,1.0,3,5,0.0,3,20,0.0
+q_0017,Which company was involved in the acquisition of KCS?,182,1,1,1,1.0,4,35,1.0,3,4,0.3333333333333333,3,20,0.0
+q_0018,Where is AffectoGenimap Oyj located?,323,2,0,1,0.5,8,45,1.0,5,2,0.2,7,21,0.0
+q_0019,What company does Padmasree Warrior work for?,166,1,1,1,1.0,5,45,1.0,3,2,0.6666666666666666,4,24,0.0
+q_0020,What company does Randall J. Lewis work for?,192,1,1,1,1.0,4,42,1.0,2,2,1.0,3,24,0.0
+q_0021,Where does John N.Burke work?,429,1,1,1,1.0,5,42,1.0,2,2,1.0,3,23,0.0
+q_0022,What products or services does Halliburton offer?,29,1,1,1,1.0,8,55,1.0,2,7,0.0,2,27,0.0
+q_0023,What products or services does Adobe offer?,171,4,0,1,0.25,4,40,1.0,1,6,1.0,1,20,1.0
+q_0024,Where is Mandarin Oriental located?,155,1,1,1,1.0,7,46,1.0,5,5,0.2,5,20,0.0
+q_0025,Which company was involved in the acquisition of Celgene?,14,1,1,1,1.0,6,33,1.0,5,6,0.6,5,18,0.6
+q_0026,Where does Mr. Liggins work?,403,3,0,1,0.3333333333333333,6,48,1.0,4,5,0.0,6,24,0.0
+q_0027,Where is SOMERSET located?,75,,0,0,0.0,6,59,0.0,2,4,1.0,2,23,0.0
+q_0028,What products or services does VIA optronics AG ( NYSE: VIAO ) offer?,78,1,1,1,1.0,9,60,1.0,4,5,0.0,5,20,0.0
+q_0029,Where is Sam Lord's Castle Resort & Spa located?,97,1,1,1,1.0,5,65,1.0,3,5,0.0,4,25,0.0
+q_0030,Which company was involved in the acquisition of Fitbit?,318,1,1,1,1.0,5,35,1.0,5,5,0.6,5,20,0.0
+q_0031,Where does Neal Boyle work?,436,1,1,1,1.0,6,43,1.0,3,2,0.3333333333333333,3,23,0.0
+q_0032,What products or services does Moderna offer?,88,2,0,1,0.5,3,41,1.0,1,5,1.0,1,19,0.0
+q_0033,Where is Jim Bridger located?,473,1,1,1,1.0,11,55,1.0,3,5,0.6666666666666666,10,25,0.0
+q_0034,Where does Aman Desai work?,55,,0,0,0.0,6,46,0.0,4,2,0.5,5,24,0.0
+q_0035,Which company was involved in the acquisition of certain intangible assets?,393,,0,0,0.0,7,37,0.7142857142857143,3,5,0.3333333333333333,6,20,0.0
+q_0036,Where does Sharmistha Dubey work?,289,1,1,1,1.0,10,53,1.0,5,2,0.4,12,24,0.0
+q_0037,Tell me about Scott Belsky's professional background,255,,0,0,0.0,8,43,0.0,6,5,0.5,7,25,0.0
+q_0038,"Which company makes maintenance , repair and overhaul services?",96,,0,0,0.0,4,56,0.0,1,6,0.0,2,40,0.0
+q_0039,Tell me about Meg Whitman's professional background,284,1,1,1,1.0,6,39,1.0,2,2,1.0,3,24,0.0
+q_0040,Tell me about Mr. Nadella's professional background,152,1,1,1,1.0,19,59,1.0,3,2,0.6666666666666666,16,23,0.0
+q_0041,Where is Novel Laboratories Inc located?,61,,0,0,0.0,5,45,0.0,3,5,0.0,3,20,0.0
+q_0042,Which company makes Fluocinolone Acetonide Topical Oil?,61,1,1,1,1.0,5,38,1.0,3,5,0.0,3,20,0.0
+q_0043,Which company makes anti-cancer drug candidate?,85,,0,0,0.0,5,51,0.0,2,4,0.0,2,23,0.0
+q_0044,What company does Tim Cook work for?,201,1,1,1,1.0,11,57,1.0,8,5,0.625,9,25,0.0
+q_0045,Which company was involved in the acquisition of Vetco Gray?,226,1,1,1,1.0,9,44,1.0,5,5,0.6,10,20,0.2
+q_0046,Where does Dr. Sherwin work?,437,1,1,1,1.0,5,51,1.0,2,5,1.0,2,25,0.0
+q_0047,Where is HARTFORD located?,83,,0,0,0.0,7,55,0.0,3,5,0.0,5,20,0.0
+q_0048,Tell me about Randall J. Lewis's professional background,192,1,1,1,1.0,4,46,1.0,2,2,1.0,3,27,0.0
+q_0049,What products or services does Tallink offer?,165,,0,0,0.0,3,50,0.0,1,6,0.0,2,23,0.0
+q_0050,Where does Mr. Becker work?,434,1,1,1,1.0,3,51,1.0,2,2,1.0,2,24,0.0
+q_0051,What company does Meg Whitman work for?,284,1,1,1,1.0,6,40,1.0,2,2,1.0,3,24,0.0
+q_0052,What products or services does Atraco offer?,63,1,1,1,1.0,11,68,1.0,5,5,0.2,10,20,0.0
+q_0053,Which company was involved in the acquisition of Ria?,406,1,1,1,1.0,5,42,1.0,4,5,0.25,4,20,0.0
+q_0054,What products or services does Embraer ( ERJ ) offer?,96,1,1,1,1.0,4,35,1.0,1,9,1.0,2,26,0.0
+q_0055,Where does Padmasree Warrior work?,166,1,1,1,1.0,5,43,1.0,3,2,0.6666666666666666,4,24,0.0
+q_0056,Where is retail stores located?,160,,0,0,0.0,9,52,0.2222222222222222,5,6,0.4,8,19,0.0
+q_0057,Which company makes embeddable Linux?,170,1,1,1,1.0,7,61,1.0,2,6,0.0,6,29,0.0
+q_0058,Where is warehouse property located?,386,1,1,1,1.0,4,43,1.0,1,5,0.0,2,21,0.0
+q_0059,Tell me about Padmasree Warrior's professional background,166,1,1,1,1.0,5,38,1.0,3,2,0.6666666666666666,4,23,0.0
+q_0060,"What products or services does CNS Pharmaceuticals , Inc. ( NASDAQ:CNSP ) offer?",85,1,1,1,1.0,5,50,1.0,2,5,0.0,2,20,0.0
+q_0061,Tell me about Sharmistha Dubey's professional background,289,1,1,1,1.0,10,48,1.0,5,2,0.4,12,24,0.0
+q_0062,Tell me about Tim Cook's professional background,201,1,1,1,1.0,11,46,1.0,8,3,0.375,9,24,0.0
+q_0063,Which company was involved in the acquisition of MarVista Entertainment?,256,1,1,1,1.0,5,38,1.0,4,5,0.25,4,20,0.0
+q_0064,Which company makes advisory services?,441,,0,0,0.0,6,47,0.0,4,2,0.5,4,23,0.0
+q_0065,Where is Atraco located?,63,1,1,1,1.0,11,51,1.0,5,2,0.0,10,21,0.0
+q_0066,Where is Embedded Processing located?,298,2,0,1,0.5,9,58,1.0,1,6,0.0,3,29,0.0
+q_0067,What products or services does IBM offer?,170,4,0,1,0.25,7,50,1.0,2,9,0.5,6,26,0.0
+q_0068,Where does Mr. Nadella work?,152,1,1,1,1.0,19,55,1.0,3,2,0.6666666666666666,16,23,0.0
+q_0069,Where is 6G research lab located?,43,2,0,1,0.5,7,51,1.0,4,2,0.5,5,23,0.0
+q_0070,Where does Mr. Smith work?,435,3,0,1,0.3333333333333333,6,39,1.0,2,2,0.5,5,23,0.0
+q_0071,What company does Sharmistha Dubey work for?,289,1,1,1,1.0,10,47,1.0,5,2,0.4,12,23,0.0
+q_0072,Tell me about Sanford Alexander Moss's professional background,185,1,1,1,1.0,3,45,1.0,2,5,0.5,2,25,0.0
+q_0073,Which company makes motorbikes?,310,1,1,1,1.0,6,42,1.0,4,4,0.25,5,18,0.0
+q_0074,Which company was involved in the acquisition of AMCORE?,389,1,1,1,1.0,2,33,1.0,1,5,0.0,1,20,0.0
+q_0075,What company does Mr. Nadella work for?,152,1,1,1,1.0,19,52,1.0,3,2,0.6666666666666666,16,23,0.0
+q_0076,Tell me about Tony Xu's professional background,157,1,1,1,1.0,6,42,1.0,3,2,0.6666666666666666,5,24,0.0
+q_0077,Where is Davenport located?,382,,0,0,0.0,5,47,0.0,1,6,1.0,2,19,0.0
+q_0078,Where does Ms. Fournier work?,430,1,1,1,1.0,8,46,1.0,2,2,1.0,5,23,0.0
+q_0079,What company does Ronnie Screwvala work for?,159,1,1,1,1.0,7,43,1.0,6,2,0.16666666666666666,6,23,0.0
+q_0080,Where is Dataiku located?,150,1,1,1,1.0,5,43,1.0,3,2,0.3333333333333333,4,21,0.25
+q_0081,"What products or services does Corbus Pharmaceuticals Holdings , Inc. ( NASDAQ: CRBP ) offer?",79,1,1,1,1.0,8,44,1.0,3,5,0.0,3,20,0.0
+q_0082,Which company was involved in the acquisition of Saffron Technology?,301,1,1,1,1.0,5,39,1.0,4,5,0.25,4,20,0.0
+q_0083,Where is Polaris Inc. located?,295,1,1,1,1.0,6,54,1.0,2,5,0.0,5,25,0.0
+q_0084,Where is Boston located?,79,,0,0,0.0,8,50,0.125,3,5,0.0,3,20,0.0
+q_0085,"What products or services does NETSCOUT SYSTEMS , INC. ( NASDAQ: NTCT ) offer?",81,1,1,1,1.0,9,55,1.0,2,5,0.0,5,20,0.0
+q_0086,Where does Pekka Lundmark work?,43,1,1,1,1.0,7,43,1.0,4,2,0.5,5,23,0.0
+q_0087,Where does Scott Belsky work?,255,,0,0,0.0,8,50,0.0,6,5,0.5,7,25,0.0
+q_0088,Where is ClimateCare located?,300,2,0,1,0.5,6,49,1.0,5,5,0.2,5,20,0.2
+q_0089,Where is Grab A Grub located?,249,1,1,1,1.0,7,44,1.0,6,5,0.0,6,20,0.0
+q_0090,Which company was involved in the acquisition of First Interstate Bancorp?,247,1,1,1,1.0,6,41,1.0,5,5,0.6,5,20,0.0
+q_0091,Which company was involved in the acquisition of shares?,390,1,1,1,1.0,6,47,1.0,3,3,0.3333333333333333,3,18,0.0
+q_0092,Which company makes wireless communication services?,447,2,0,1,0.5,3,47,1.0,1,5,0.0,1,20,0.0
+q_0093,"Where does Edward Smith , III work?",433,1,1,1,1.0,7,38,1.0,2,2,1.0,5,23,0.0
+q_0094,Which company makes cell line?,36,1,1,1,1.0,8,50,1.0,3,3,1.0,4,18,0.75
+q_0095,What company does Scott Belsky work for?,255,1,1,1,1.0,8,47,1.0,6,5,0.5,7,25,0.0
+q_0096,What products or services does Virgin Galactic offer?,107,2,0,1,0.5,3,41,1.0,1,5,0.0,1,20,0.0
+q_0097,Which company was involved in the acquisition of Marshall and lIsley Corporation?,385,1,1,1,1.0,7,43,1.0,4,2,0.25,5,21,0.0
+q_0098,What products or services does BHP offer?,46,3,0,1,0.3333333333333333,4,49,1.0,1,5,0.0,1,20,0.0
+q_0099,Where does Meg Whitman work?,284,1,1,1,1.0,6,42,1.0,2,2,1.0,3,24,0.0
